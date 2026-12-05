@@ -1,5 +1,5 @@
 
-365 Days to Google | Day 04/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
+365 Days to Google | Day 05/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
 # LeetCode-Journey
 **365 Days to Google - Day 1 se start** 🚀
 
@@ -13,3 +13,4 @@ Ex-Tata Steel → Self-taught Python Developer
 | 2 | 0007 Reverse Integer | Math | [Code](./Day-02/0007-Reverse-Integer.py) |
 | 3 | 0011 Container With Most Water | 2 Pointers | [C++](./Day-03/0011_container_with_most_water.cpp) [Py](./Day-03/0011_container_with_most_water.py) |
 | 4 | 217 Contains Duplicate | Arrays + Hash Set |[Code](./Day-04/217_Contains_Duplicate.py)
+| 5 | Two Sum | Arrays + Hash Maps/ Dictionary + Time Complexity |  
