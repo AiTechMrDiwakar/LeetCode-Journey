@@ -14,4 +14,4 @@ Ex-Tata Steel → Self-taught Python Developer
 | 3 | 0011 Container With Most Water | 2 Pointers | [C++](./Day-03/0011_container_with_most_water.cpp) [Py](./Day-03/0011_container_with_most_water.py) |
 | 4 | 217 Contains Duplicate | Arrays + Hash Set |[Code](./Day-04/217_Contains_Duplicate.py)
 | 5 | Two Sum | Arrays + Hash Maps/ Dictionary + Time Complexity |[Code](./Day-05/Two_Sum.py)  
-| 6 | Best Time To Buy and Sell Stock | Array + Greedy Algorithm + Two Pointers + min & max Track + Time & Space Complexity + Single Pass Traversal |[Code}(./Day-06/Best_Time_To_Buy_And_Sell_Stock.py)
+| 6 | Best Time To Buy and Sell Stock | Array + Greedy Algorithm + Two Pointers + min & max Track + Time & Space Complexity +etc |[Code}(./Day-06/Day-06/Best_Time_To_Buy_And_Sell_Stock.py)
