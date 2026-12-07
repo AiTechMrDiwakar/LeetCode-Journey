@@ -1,5 +1,5 @@
 
-365 Days to Google | Day 05/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
+365 Days to Google | Day 07/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
 # LeetCode-Journey
 **365 Days to Google - Day 1 se start** 🚀
 
@@ -15,3 +15,4 @@ Ex-Tata Steel → Self-taught Python Developer
 | 4 | 217 Contains Duplicate | Arrays + Hash Set |[Code](./Day-04/217_Contains_Duplicate.py)
 | 5 | Two Sum | Arrays + Hash Maps/ Dictionary + Time Complexity |[Code](./Day-05/Two_Sum.py)  
 | 6 | Best Time To Buy and Sell Stock | Array + Greedy Algorithm + Two Pointers + min & max Track + Time & Space Complexity +etc |[Code](./Day-06/Best_Time_To_Buy_And_Sell_Stock.py)
+| 7 | Maximum Subarray | Array + Dynamic Programming + Kadane's Algorithm |[Code](.Day-07/Maximum_Subarray.py)
