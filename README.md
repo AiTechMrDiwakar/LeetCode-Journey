@@ -1,5 +1,5 @@
 
-365 Days to Google | Day 10/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
+365 Days to Google | Day 11/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
 # LeetCode-Journey
 **365 Days to Google - Day 1 se start** 🚀
 
@@ -19,3 +19,4 @@ Ex-Tata Steel → Self-taught Python Developer
 | 8 | Product Of Array Except Self | Arrays + Prefix Product + Left & Right Product + Space Optimization |[Code](./Day-08/Product_Of_Array_Except_Self.py)
 | 9 | Valid Anagram | String Manipulation + Hah Map + Frequency Counting + Sorting + Array |[Code](./Day-09/Valid_Anagram.py)
 | 10 | Group Anagrams | String Manipulation + Hah Map + Frequency Counting + Sorting + Array & List |[Code](./Day-10/Group_Anagrams.py) 
+| 11 | Top K frequent element | HashMap + Frequency + Sorting + Heap + Bucket Sort |[Code](.Day-11/Top_K_Frequent_Element.py)
