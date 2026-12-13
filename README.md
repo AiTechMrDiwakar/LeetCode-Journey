@@ -1,5 +1,5 @@
 
-365 Days to Google | Day 12/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
+365 Days to Google | Day 13/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
 # LeetCode-Journey
 **365 Days to Google - Day 1 se start** 🚀
 
@@ -21,3 +21,4 @@ Ex-Tata Steel → Self-taught Python Developer
 | 10 | Group Anagrams | String Manipulation + Hah Map + Frequency Counting + Sorting + Array & List |[Code](./Day-10/Group_Anagrams.py) 
 | 11 | Top K frequent element | HashMap + Frequency + Sorting + Heap + Bucket Sort |[Code](.Day-11/Top_K_Frequent_Element.py)
 | 12 | Longest Consecutive Sequence | Array + Hash Set + Sorting + Time Complexity |[Code](.Day-12/Longest_Consecutive_Sequence.py)
+| 13 |
