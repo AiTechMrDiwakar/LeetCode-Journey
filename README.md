@@ -1,5 +1,5 @@
 
-365 Days to Google | Day 16/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
+365 Days to Google | Day 17/365 | DSA + LeetCode | C++ & Python | Ex-Tata Steel 
 # LeetCode-Journey
 **365 Days to Google - Day 1 se start** 🚀
 
@@ -25,3 +25,4 @@ Ex-Tata Steel → Self-taught Python Developer
 | 14 |
 | 15 |
 | 16 |
+| 17 |
